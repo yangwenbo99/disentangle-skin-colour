@@ -1,6 +1,6 @@
 # Automated Disentangling Analysis of Skin Colour for Lesion Images
 
-This is the code repository for the paper "Automated Disentangling Analysis of Skin Colour for Lesion Images" (<https://arxiv.org/abs/2602.19055>).  I am still working on polishing the documentation and annotation, but the codebase should contain all the necessary components to reproduce the training and testing of the skin colour model. 
+This is the code repository for the paper "Automated Disentangling Analysis of Skin Colour for Lesion Images" (arXiv version available at <https://arxiv.org/abs/2602.19055>, to be published in a conference proceeding).  I am still working on polishing the documentation and annotation, but the codebase should contain all the necessary components to reproduce the training and testing of the skin colour model. 
 
 ## Dataset
 
