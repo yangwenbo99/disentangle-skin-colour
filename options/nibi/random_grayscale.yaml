@@ -1,0 +1,5 @@
+data:
+  train:
+    grayscale_method: 'random'
+    # Can be 'random' or 'default'
+

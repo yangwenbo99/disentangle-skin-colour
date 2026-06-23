@@ -1,0 +1,38 @@
+hardware:
+  # we never use cpu only
+  n_GPUs: 1  # number of GPUs
+
+data:
+  patch_size: 192  # final patch size (crop_size -> patch_size)
+  train:
+    # The dataset part is rather tricky, read docstrings for reference. 
+    enabled: true
+    type: 'Single_Dataset'  # train dataset type # NOTE: the second 's' is in lower case
+    n_threads: 6            # number of threads for loading THIS dataset
+    batch_size: 22          # Batch size for THIS data loader
+    crop_size: 320          # crop patch size
+    list_type: 'unpaired_csv'  # This option is redundant.  It is here on 
+                             # purpose for avoiding misconfig.
+    use_lmdb: true
+    db_basedir: '/path/to/train_lmdb/data'           # for LMDB
+    root: '/path/to/images' # Doesn't matter for LMDB, useful if the path in the filelist is relative
+    csv: '/path/to/train_lmdb/res.csv'
+    csv_A_column: 'name'
+    csv_B_column: null
+    use_ghelri: true
+    ghelri_scale: 16
+    input_noise_level: 0.04
+    csv_path_is_relative: true
+    suppress_crop: False
+
+train:
+  epochs: 50  # number of epochs to train the degradation encoder
+
+network:
+  netE:
+    # netE
+    type: 'DummyMoCo'
+
+log:
+  save: 'EXP_NAME'  # file name to save
+  save_every: 10  # how many epoches to wait before saving the model

@@ -1,0 +1,16 @@
+network:
+  netCprs_loc:
+    enabled: True
+    type: EntropyBottleneckImg
+    out_channel_N: 64
+    in_channel_N: 4
+    head:
+      type: "2D"
+    tail:
+      type: "2D"
+loss:
+  # lambda_bpp_g: 0.01  # 
+  lambda_bpp_l: 0.25  # 
+
+
+

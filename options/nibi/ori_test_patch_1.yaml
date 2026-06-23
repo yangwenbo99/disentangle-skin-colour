@@ -1,0 +1,12 @@
+network:
+  netE:
+    # netE
+    type: 'DummyMoCo'
+
+loss:
+  lambda_bpp_g: 0.003  #  ????
+  lambda_diver: 0.05  # Diversity Loss multiplier
+  lambda_color: 0.1  # Just keep this as 1, we have set it above
+
+log:
+  save: 'EXP_NAME'  # file name to save
